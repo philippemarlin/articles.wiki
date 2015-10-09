@@ -1,4 +1,4 @@
-
+![](http://i2.wp.com/eitwebguru.com/wp-content/uploads/2015/06/SEO-Techniques.jpg?resize=516%2C288)
 
 Each website has the different position because they have different optimization. Actually, the main key here it’s to make the good optimization and make the website get the position on search engine. You have know, that all website not always has the position in search engine. Moreover the website has no visitor. And also there is some website in first position but has no visitor. Its all has different factor that makes the website have no visitor. So, you have optimized your website by [SEO optimization](http://www.brainfoundation.net/2015/05/how-to-build-organic-seo-well.html). Here, SEO optimization is the right strategy to make the position have many visitors. 
 
