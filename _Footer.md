@@ -1,1 +1,1 @@
-For more information about ​​IPAD and DOMOTICS, please visit [http://www.interfaceglobe.com/it/](http://www.interfaceglobe.com/it/)
+Footer
