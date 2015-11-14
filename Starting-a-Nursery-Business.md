@@ -9,3 +9,5 @@ The online nursery offers you with choices of plants, trees, and seedlings. It o
 This wholesale online nursery is capable of delivering plants in large quantity. When you are shopping at this nursery, you must at least purchase 25 plants of the same species. 25 is the minimum order that is received by this nursery. Meanwhile, there is no maximum order. You can even buy 1000 plants of perennials. This nursery also offers you with plants in various sizes and heights.
 
 This nursery is not only offers you with high quality plants and trees. It also offers you with some information about each of the species it sells. Therefore, you can get more knowledge about the plants and trees you sell. It is surely very beneficial for new nursery owners. This knowledge will enable you to educate your customer about how to grow the plants and trees they buy. In consequence, your customers will be happy to shop in your nursery. And your nursery will be thriving.
+
+For more information to **Starting a Nursery Business**, please visit [http://www.wholesalenurseryco.com/](http://www.wholesalenurseryco.com/)
