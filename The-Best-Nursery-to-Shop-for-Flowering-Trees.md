@@ -9,3 +9,5 @@ If you want to have a flowering tree in your garden, you can get it at **[Tree N
 When you are shopping for flowering trees in this online nursery, you can buy them in different height. The shortest ones offered by this company are between 1 and 2 ft. Meanwhile the tallest ones are between 4 and 5 ft. This online nursery is capable of receiving large number of order. That’s because it serves both individuals and wholesaler.  You will be able to buy the trees in wholesale price if you buy 100 plants of a species of tree. This nursery also gives you a free plant though you only order a single tree.
 
 Aside from flowering trees, this online nursery also provides you with choices of plants. You can buy shrubs, perennial plants, mosses, ferns, berry plants, and vines. All of them are in high quality and sold in competitive price.
+
+To know **The Best Nursery to Shop for Flowering Trees**, please visit [http://www.treenurseryco.com/](http://www.treenurseryco.com/)
