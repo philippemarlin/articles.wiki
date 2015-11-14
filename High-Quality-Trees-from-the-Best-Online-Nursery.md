@@ -9,3 +9,5 @@ One of the best online nurseries is TN Online Plant Nursery. TN Nursery is the c
 These trees are sold in different heights. You can buy one which is around 2, 3, or 4 ft tall. This nursery offers you with trees in competitive price. You can even get free trees when you are shopping at this nursery. And if you buy at least 100 trees, you will get discount. This nursery will charge you with wholesale price if you buy the trees in large amount. This nursery will not charge you with shipping cost. Therefore, you do not need to worry about the price of the trees you buy.
 
 If you are a beginner gardener, shopping from this nursery can be very beneficial for you. TN Nursery offers you with all the information about the trees you buy. It educates you on what type of soil the trees need. It also educates you on how much sun and water the trees need. In consequence, you can grow the trees you buy successfully. 
+
+For more information about **High Quality Trees from the Best Online Nursery** please visit [http://www.tnnursery.net/](http://www.tnnursery.net/)
