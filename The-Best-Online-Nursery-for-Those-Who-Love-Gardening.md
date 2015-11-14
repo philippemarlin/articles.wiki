@@ -9,3 +9,5 @@ If you cannot find an excellent nursery around your area, you can get the plants
 In this online nursery, you can shop any plants and trees you need to make your garden beautiful. You can shop for various species of moss, perennials, ferns, and trees. To add some shade in your garden you can buy dogwood trees, flowering trees, maple, and many other trees. And if you want to add more privacy in your garden, you can buy some box shrubs from this nursery. If you need some free maintenance plants, you must get some perennials plants.
 
 All these trees and plants are available for homeowners and wholesaler. This nursery will receive both small number of order and large number of order. For smaller plants, the minimum order is three plants. Meanwhile, for flowering trees, the minimum order is one. When you are shopping from this nursery, you do not need to worry about shipping cost. That’s because it offers you with free shipping.
+
+For more information about **The Best Online Nursery for Those Who Love Gardening**, please visit [http://www.onlineplantnursery.com/](http://www.onlineplantnursery.com/)
