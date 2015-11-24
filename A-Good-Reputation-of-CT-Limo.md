@@ -16,7 +16,7 @@ As one of the person who will use the public transportation in this Connecticut 
  
 The best public transportation becomes the main necessity by people if they want to go anywhere without ride their car by their self. If you are in position like this, you can choose Car Service CT that really ready to accompany you from one location to other locations. You can reach your destinations easily without move from the first transportation to other transportation. So, let’s book now at this address:
 
-Company Name: **CT Airlink** 
-Office Locations: **Connecticut, NYC, JFK Airport, Newark Airport, And LaGuardia Airport. **
+Company Name: **CT Airlink**
+Office Locations: **Connecticut, NYC, JFK Airport, Newark Airport, And LaGuardia Airport.**
 Phone Number: **1-203-706-9996**
 Web: **[www.ctairlink.com](http://www.ctairlink.com/)**
