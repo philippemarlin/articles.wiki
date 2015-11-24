@@ -15,7 +15,7 @@ In this Connecticut city, there are many car services so you can choose one of t
 As one of the person who will use the public transportation in this Connecticut city, you can believe it to Car Service CT. This car service will give the best service for you and your journey will be comfortable and safety. So, you will enjoy your journey and you don’t be disturbed by many problems. It is because CT LIMO provides the best choices to the passages and the quality is very optimal. 
  
 The best public transportation becomes the main necessity by people if they want to go anywhere without ride their car by their self. If you are in position like this, you can choose Car Service CT that really ready to accompany you from one location to other locations. You can reach your destinations easily without move from the first transportation to other transportation. So, let’s book now at this address:
- 
+
 Company Name: **CT Airlink** 
 Office Locations: **Connecticut, NYC, JFK Airport, Newark Airport, And LaGuardia Airport. **
 Phone Number: **1-203-706-9996**
