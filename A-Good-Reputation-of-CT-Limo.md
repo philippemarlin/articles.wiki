@@ -1,4 +1,4 @@
-<img src="http://www.2theairport.com/images/airport-limo.jpg" />
+<img src="http://files.snackwebsites.net.s3.amazonaws.com/sites/zn0r8s57/images/editorimages/ezkigi5k" />
 
 As an occupant or a new arrival in Connecticut City, you can visit many interesting places there. You can reach your near or far travelling easily by using car service. You can use car service like **[CT LIMO](http://www.ctairlink.com/)**. This car service uses the Limousine car to accompany you to the many locations in Connecticut City.
  
