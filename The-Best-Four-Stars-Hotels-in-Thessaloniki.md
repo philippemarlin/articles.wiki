@@ -1,4 +1,4 @@
-![](https://d1p98clqffzjxh.cloudfront.net/excelsior/L5500.jpg)
+![](https://drive.google.com/file/d/0Bwemmc02fRXaWXU1Ykx4Ul8zcFk/view)
 
 Talk a walk or go to Thessaloniki to visit your destination you can take a rest in Hotel. In this city you will find some Hotels as your rest area for one night or more. **[Hotels in Thessaloniki](http://www.ad-imperial-hotel.gr/)** offer the best accommodation for all people and one of them is Imperial Palace Hotels which located in Thessaloniki center. This four stars hotel in this city and then you can book from now and get the best facilities. 
 
