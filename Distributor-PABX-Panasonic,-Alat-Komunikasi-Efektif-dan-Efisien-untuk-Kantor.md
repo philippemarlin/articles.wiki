@@ -1,4 +1,4 @@
-![](http://djayabersama.com/images/slide/pabx-panasonic.jpg)
+![](http://www.fastrax.co.nz/wp-content/uploads/Pabx-Panasonic-KX-TES824.jpg)
 
 Ketika Anda memanfaatkan layanan telekomunikasi di publik, Anda berarti menggunakan perangkat PABX. Merupakan kependekan dari Private Automatic Branch exchange, perangkat ini merupakan alat-alat elektronik yang merupakan penerus, penyambung, ataupun pengatur untuk menghubungkan satu ruang dengan yang lain, internal ataupun eksternal. Biasanya perangkat ini sendiri terhubung ke perangkat untuk telekomunikasi yang publik semacam Telkom. Salah satu penyedia perangkat tersebut adalah **[distributor PABX Panasonic](http://visindo-global.indonetwork.co.id/products/distributor-pabx-panasonic-249935)**.
 
