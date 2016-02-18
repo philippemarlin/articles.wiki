@@ -16,7 +16,7 @@ If you are a buyer, then look around the Craigslist closely to see which seller 
 
 Making money from the Craigslist requires some tactics and patience. You only need to find a good deal on any item and buy that. Then you need to sell it on the higher price. The more expensive you sell it from the original deal, the more profit you will likely earn. Patience is the key here because this tactic might take time of up to 2 weeks to 2 months. Use your foresight skills wisely and go over the demand-supply graph for the particular product. In case your item doesn’t sell at a certain price for very long time period then decrease the price.
 
-Summing up
+**Summing up**
 
 All in all, you need a good hand job on the Craigslist to earn money and buy and sell wisely. Craigslist west Palm Beach FL  is just the place for you to get started.
 
